@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.38
+
+- Mise à jour automatique de Codex CLI de `0.177.4` vers `0.178.0`
+- Version détectée via le canal stable npm `@openai/codex`
 ## 0.5.37
 
 - Mise à jour automatique de Codex CLI de `0.177.3` vers `0.177.4`
